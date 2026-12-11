@@ -1,6 +1,7 @@
-Crimean War 1.3.1 - the November 21 game patch
+Crimean War 1.3.2 - the December 11 game patch
 
-- Checked against the War of Rights patch of November 21, 2026: it changed only the game program and its engine files, none of which the mod replaces. Every mod file is unchanged from 1.3.0, so this version re-sends the full set for anyone on an older Mod Manager.
+- Updated for the War of Rights patch of December 11, 2026: the game's item data now matches the new patch (its version check and the two new candy-cane items), and the third-person animations keep the patch's new short-sword moves.
+- Nothing else changed: only two small files download.
 - Still client-side only: you can join normal servers, and other players see the vanilla game.
 
-Built for the War of Rights patch of November 21, 2026 (Steam build 26832388).
+Built for the War of Rights patch of December 11, 2026 (Steam build 27321723).
