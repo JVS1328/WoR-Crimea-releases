@@ -1,7 +1,7 @@
-Crimean War 1.3.3 - the December 11 evening patch
+Crimean War 1.3.4 - the December 15 patch
 
-- The game's second patch of December 11 added a spectator count to the TAB scoreboard. The mod's scoreboard (Russia / Allies and the Crimean rank insignia) is now rebuilt on the new one, so the count shows.
-- Nothing else changed: one small file downloads.
-- Still client-side only: you can join normal servers, and other players see the vanilla game.
+- The December 15 patch changed the TAB scoreboard again. The mod's scoreboard (Russia / Allies and the Crimean rank insignia) is rebuilt on the new one, so it keeps working.
+- The loading-screen tips now include the patch's new and reworded tips. Its new tip about the Lorenz rifle is rewritten for the mod: that item is the French Mle 1842, a smoothbore musket with a fixed sight.
+- Nothing else changed: two files download (about 87 MB).
 
-Built for the War of Rights patch of December 11, 2026 (Steam build 27324855).
+Built for the War of Rights patch of December 15, 2026 (Steam build 27414083).
