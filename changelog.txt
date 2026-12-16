@@ -1,7 +1,6 @@
-Crimean War 1.3.4 - the December 15 patch
+Crimean War 1.3.5 - the December 16 patch
 
-- The December 15 patch changed the TAB scoreboard again. The mod's scoreboard (Russia / Allies and the Crimean rank insignia) is rebuilt on the new one, so it keeps working.
-- The loading-screen tips now include the patch's new and reworded tips. Its new tip about the Lorenz rifle is rewritten for the mod: that item is the French Mle 1842, a smoothbore musket with a fixed sight.
-- Nothing else changed: two files download (about 87 MB).
+- Updated for the game's latest patch (December 16, 2026). The patch fixed the big candy cane's melee swing. The mod's item data is now rebuilt on the new game files, so that fix also works with the mod installed (1.3.4 would undo it).
+- Nothing else changed: one small file downloads (about 1.5 MB).
 
-Built for the War of Rights patch of December 15, 2026 (Steam build 27414083).
+Built for the War of Rights patch of December 16, 2026 (Steam build 27440814).
